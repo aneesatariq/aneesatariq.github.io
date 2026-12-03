@@ -9,6 +9,13 @@
   color: var(--color-text);
   box-shadow: var(--shadow-lg), 0 0 0 1px rgba(255, 255, 255, 0.04);
   z-index: var(--z-dialog);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.welcome-dialog::-webkit-scrollbar {
+  width: 0;
+  height: 0;
 }
 
 .welcome-dialog[open] {
@@ -162,5 +169,12 @@
 
   .welcome-dialog {
     overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .welcome-dialog::-webkit-scrollbar {
+    width: 0;
+    height: 0;
   }
 }

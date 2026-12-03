@@ -1,7 +1,7 @@
 import { detailMarkup, inixioMarkup } from './render.js';
 import { qs, qsa, setHtml } from './utils.js';
 
-export function initDialogs(content, settings) {
+export function initDialogs(content, settings, version = {}) {
   if (settings.features?.detailDialogs === false) return;
 
   const root = document.documentElement;
@@ -54,7 +54,7 @@ export function initDialogs(content, settings) {
 
   document.addEventListener('click', (event) => {
     if (!event.target.closest('[data-open-inixio]') || !inixioDialog || !inixioBody) return;
-    setHtml(inixioBody, inixioMarkup(content.inixioProfile, content.ui));
+    setHtml(inixioBody, inixioMarkup(content.inixioProfile, content.ui, version));
     open(inixioDialog);
   });
 }

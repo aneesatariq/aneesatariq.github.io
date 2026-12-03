@@ -75,7 +75,7 @@ async function boot() {
   document.documentElement.classList.add('is-ready');
   initNav(content, settings);
   initFilters(content, settings);
-  initDialogs(content, settings);
+  initDialogs(content, settings, version);
   initContact(content, settings);
   initMotion(settings);
   initEffects(settings);

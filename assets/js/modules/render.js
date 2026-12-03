@@ -539,58 +539,93 @@ export function renderFooter(content) {
   qs('[data-back-to-top]')?.setAttribute('aria-label', content.ui?.backToTop || 'Back to top');
 }
 
+function detailSection(title, items, iconId, gold = false) {
+  return `
+    <section class="dialog__section${gold ? ' dialog__section--gold' : ''}">
+      <div class="dialog__section-head">
+        <span class="icon-tile${gold ? '' : ' icon-tile--cyan'}">${icon(iconId)}</span>
+        <h4>${esc(title)}</h4>
+      </div>
+      ${listMarkup(items)}
+    </section>`;
+}
+
 export function detailMarkup(type, item, ui = {}) {
   if (!item) return '';
+  const eyebrow = type === 'service' ? 'Service detail' : ui.representativeBadge || 'Representative scope';
   return `
-    <div class="dialog__header">
-      <div>
-        <p class="eyebrow">${esc(type === 'service' ? 'Service detail' : ui.representativeBadge || 'Representative scope')}</p>
+    <div class="dialog__band">
+      <div class="dialog__band-copy">
+        <p class="eyebrow">${esc(eyebrow)}</p>
         <h2 id="detail-dialog-title">${esc(item.title)}</h2>
       </div>
       <button class="dialog__close" type="button" data-close-dialog aria-label="${esc(ui.closeDialog || 'Close details')}">${icon('close')}</button>
     </div>
-    <p style="color:var(--color-text-muted)">${esc(item.summary || '')}</p>
-    <div class="dialog__section">
-      <h4>${esc(ui.directResponsibilities || 'My direct responsibilities')}</h4>
-      ${listMarkup(item.directResponsibilities)}
+    <div class="dialog__body">
+      <p class="dialog__lead">${esc(item.summary || '')}</p>
+      ${detailSection(ui.directResponsibilities || 'My direct responsibilities', item.directResponsibilities, 'check')}
+      ${detailSection(ui.coordinatedSupport || 'Specialist support I can coordinate', item.coordinatedSupport, 'handshake', true)}
+      ${detailSection(ui.proposedDeliverables || 'Proposed deliverables', item.proposedDeliverables, 'file')}
     </div>
-    <div class="dialog__section dialog__section--gold">
-      <h4>${esc(ui.coordinatedSupport || 'Specialist support I can coordinate')}</h4>
-      ${listMarkup(item.coordinatedSupport)}
+    <div class="dialog__footer">
+      <a class="btn btn--gold btn--small" href="#contact" data-close-dialog>${esc('Discuss this scope')}${icon('arrow', 'icon-arrow')}</a>
     </div>
-    <div class="dialog__section">
-      <h4>${esc(ui.proposedDeliverables || 'Proposed deliverables')}</h4>
-      ${listMarkup(item.proposedDeliverables)}
-    </div>
-    <a class="btn btn--gold btn--small" style="justify-self:start" href="#contact" data-close-dialog>${esc("Discuss this scope")}${icon('arrow', 'icon-arrow')}</a>
   `;
 }
 
-export function inixioMarkup(profile, ui = {}) {
+function phoneHref(phone = '') {
+  const digits = String(phone).replace(/[^\d+]/g, '');
+  return digits ? `tel:${digits}` : '#';
+}
+
+function websiteHost(url = '') {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return url.replace(/^https?:\/\//i, '').replace(/\/$/, '');
+  }
+}
+
+export function inixioMarkup(profile, ui = {}, version = {}) {
   if (!profile) return '';
+  const release = version.version || '1.1.0';
+  const year = new Date().getFullYear();
   return `
-    <div class="dialog__header">
-      <div>
-        <p class="eyebrow">${esc(profile.name)}</p>
-        <h2 id="inixio-dialog-title">${esc(profile.founder)}</h2>
+    <div class="dialog__band">
+      <div class="inixio-brand">
+        <img src="${esc(assetUrl(profile.logo))}" alt="${esc(profile.name)}" width="160" height="48" decoding="async">
       </div>
       <button class="dialog__close" type="button" data-close-dialog aria-label="${esc(ui.closeDialog || 'Close details')}">${icon('close')}</button>
     </div>
-    <p style="color:var(--color-text-muted)">${esc(profile.description)}</p>
-    <div style="display:flex;gap:1rem;align-items:center">
-      <img src="${esc(assetUrl(profile.ceoImage))}" alt="${esc(profile.ceoImageAlt || '')}" width="72" height="72" loading="lazy" style="border-radius:999px;object-fit:cover;border:1px solid var(--color-border)">
-      <div>
-        <p style="font-weight:700;font-family:var(--font-heading)">${esc(profile.title)}</p>
-        <p style="color:var(--color-text-muted);font-size:var(--fs-sm)">${esc(profile.designation)}</p>
+    <div class="dialog__body">
+      <h3 class="inixio-title" id="inixio-dialog-title">${esc(profile.name)}</h3>
+      <p class="dialog__lead">${esc(profile.description)}</p>
+      <div class="inixio-founder">
+        <img src="${esc(assetUrl(profile.ceoImage))}" alt="${esc(profile.ceoImageAlt || '')}" width="72" height="72" loading="lazy" decoding="async">
+        <div>
+          <strong>${esc(profile.founder)}</strong>
+          <span class="role">${esc(profile.title)}</span>
+          <span class="designation">${esc(profile.designation)}</span>
+        </div>
+      </div>
+      <div class="inixio-contact-head"><h3>${esc(profile.contactTitle || 'Contact Information')}</h3></div>
+      <div class="inixio-contacts">
+        <a class="inixio-contact" href="${esc(profile.website)}" rel="noopener noreferrer" target="_blank">
+          <span class="icon-tile" aria-hidden="true">${icon('globe')}</span>
+          <span><span>${esc(profile.websiteLabel || 'Website')}</span><strong>${esc(websiteHost(profile.website))}</strong></span>
+        </a>
+        <a class="inixio-contact" href="mailto:${esc(profile.email)}">
+          <span class="icon-tile" aria-hidden="true">${icon('mail')}</span>
+          <span><span>${esc(profile.emailLabel || 'Email')}</span><strong>${esc(profile.email)}</strong></span>
+        </a>
+        <a class="inixio-contact" href="${esc(phoneHref(profile.phone))}">
+          <span class="icon-tile" aria-hidden="true">${icon('phone')}</span>
+          <span><span>${esc(profile.phoneLabel || 'Phone')}</span><strong>${esc(profile.phone)}</strong></span>
+        </a>
       </div>
     </div>
-    <div class="dialog__section">
-      <h4>${esc(profile.contactTitle)}</h4>
-      <ul>
-        <li><a href="${esc(profile.website)}" rel="noopener noreferrer" target="_blank">${esc(profile.websiteLabel)}: ${esc(profile.website)}</a></li>
-        <li><a href="mailto:${esc(profile.email)}">${esc(profile.emailLabel)}: ${esc(profile.email)}</a></li>
-        <li>${esc(profile.phoneLabel)}: ${esc(profile.phone)}</li>
-      </ul>
+    <div class="dialog__footer">
+      <span>Portfolio Version v${esc(release)} | &copy; ${year} ${esc(profile.name)}. All rights reserved.</span>
     </div>
   `;
 }

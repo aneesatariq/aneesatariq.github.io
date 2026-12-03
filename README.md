@@ -33,7 +33,7 @@ All portfolio copy and structure live in JSON:
 | [`assets/json/settings.json`](assets/json/settings.json) | Feature flags, design tokens, PWA, welcome popup, image/font paths |
 | [`assets/json/version.json`](assets/json/version.json) | Release version used for cache busting / SW updates |
 
-Edit JSON carefully (valid JSON only—no comments). After publishing content changes, bump `version` in `version.json` and the `VERSION` constant in [`sw.js`](sw.js) so clients refresh cached shell assets.
+Edit JSON carefully (valid JSON only—no comments). After publishing content changes, bump `version` in `version.json` (currently `1.1.0`) and the `VERSION` constant in [`sw.js`](sw.js) so clients refresh cached shell assets.
 
 ### Feature flags
 
@@ -41,6 +41,7 @@ In `settings.json` → `features`:
 
 - `portfolioFilters`, `toolFilters`, `detailDialogs`
 - `scrollReveal`, `academicCounters`
+- `parallax`, `tilt`, `cursorSpotlight`, `scrollProgress` — visual effects (pointer-based ones only run on hover-capable fine pointers, and all are skipped under `prefers-reduced-motion`)
 - `welcomePopup`, `copyEmail`, `contactComposer`, `backToTop`
 - `pwa`
 - `verifiedMetrics` — keep `false` until freelance performance figures are verified for public use
@@ -51,10 +52,10 @@ Hero, about, and social images are wired in `settings.json` → `assets.images`.
 
 ## Customization
 
-- **Colors / type:** `settings.json` → `design`, mirrored in [`assets/css/tokens.css`](assets/css/tokens.css)
-- **Fonts:** self-hosted in [`assets/fonts/`](assets/fonts/) (`Syne` display, `Manrope` body)
+- **Colors:** `settings.json` → `design.colors`, mirrored in [`assets/css/tokens.css`](assets/css/tokens.css)
+- **Typography:** `settings.json` → `design.typography` (`heading`, `body`, `mono` stacks, applied as CSS variables). Outfit (headings) and Inter (body) are self-hosted variable fonts in [`assets/fonts/`](assets/fonts/); mono uses the system stack `ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace`.
 - **Sections:** rendered by [`assets/js/modules/render.js`](assets/js/modules/render.js) from `content.json`
-- **Interactions:** modules under [`assets/js/modules/`](assets/js/modules/)
+- **Interactions:** modules under [`assets/js/modules/`](assets/js/modules/) — `nav` (sticky header, scroll progress, scroll-spy), `motion` (reveals, counters), `effects` (parallax, card spotlight, portrait tilt), `welcome` (first-visit modal), `contact` (validated `mailto:` composer)
 
 ## PWA
 

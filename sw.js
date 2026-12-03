@@ -1,7 +1,7 @@
 'use strict';
 
 // Network-first PWA worker with versioned shell precache for GitHub Pages / Apache.
-const VERSION = '1.0.0';
+const VERSION = '1.1.0';
 const CACHE = `aneesa-tariq-portfolio:shell:${VERSION}`;
 
 const SHELL = [
@@ -18,8 +18,10 @@ const SHELL = [
   './assets/css/layout.css',
   './assets/css/components.css',
   './assets/css/animations.css',
+  './assets/css/welcome.css',
   './assets/js/app.js',
   './assets/js/modules/utils.js',
+  './assets/js/modules/effects.js',
   './assets/js/modules/render.js',
   './assets/js/modules/nav.js',
   './assets/js/modules/filters.js',
@@ -28,8 +30,14 @@ const SHELL = [
   './assets/js/modules/motion.js',
   './assets/js/modules/welcome.js',
   './assets/js/modules/pwa.js',
-  './assets/fonts/syne-latin-variable.woff2',
-  './assets/fonts/manrope-latin-variable.woff2',
+  './assets/fonts/outfit-latin-variable.woff2',
+  './assets/fonts/inter-latin-variable.woff2',
+  './assets/image/covers/hero-480.webp',
+  './assets/image/covers/hero-800.webp',
+  './assets/image/covers/hero-800.jpg',
+  './assets/image/covers/about-480.webp',
+  './assets/image/covers/about-800.webp',
+  './assets/image/covers/about-800.jpg',
   './assets/image/icons/favicon.svg',
   './assets/image/icons/icon-192.png',
   './assets/image/icons/icon-512.png'

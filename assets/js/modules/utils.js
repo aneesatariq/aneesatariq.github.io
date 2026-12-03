@@ -17,6 +17,10 @@ export function assetUrl(path) {
   return new URL(clean, document.baseURI).href;
 }
 
+export function icon(id, className = '') {
+  return `<svg class="icon ${className}" aria-hidden="true" focusable="false"><use href="#i-${id}"/></svg>`;
+}
+
 export function setText(el, value) {
   if (!el) return;
   el.textContent = value ?? '';

@@ -1,5 +1,6 @@
 import { initContact } from './modules/contact.js';
 import { initDialogs } from './modules/dialogs.js';
+import { initEffects } from './modules/effects.js';
 import { initFilters } from './modules/filters.js';
 import { initMotion } from './modules/motion.js';
 import { initNav } from './modules/nav.js';
@@ -9,7 +10,7 @@ import { initWelcome } from './modules/welcome.js';
 import { qs } from './modules/utils.js';
 
 async function loadJson(path) {
-  const response = await fetch(new URL(path, document.baseURI), { cache: 'no-cache' });
+  const response = await fetch(new URL(path, document.baseURI));
   if (!response.ok) throw new Error(`Failed to load ${path}`);
   return response.json();
 }
@@ -38,14 +39,26 @@ function applyDesignTokens(settings) {
     if (colors[key]) root.style.setProperty(cssVar, colors[key]);
   });
 
+  const type = settings.design?.typography || {};
+  if (type.heading) root.style.setProperty('--font-heading', type.heading);
+  if (type.body) root.style.setProperty('--font-body', type.body);
+  if (type.mono) root.style.setProperty('--font-mono', type.mono);
+
   if (settings.pwa?.themeColor) {
     const theme = qs('meta[name="theme-color"]');
     if (theme) theme.setAttribute('content', settings.pwa.themeColor);
   }
 }
 
+// Wait briefly for the web fonts so the first painted hero does not reflow on swap.
+function fontsReady() {
+  const load = Promise.all([document.fonts.load('700 1em Outfit'), document.fonts.load('400 1em Inter')]).catch(() => {});
+  return Promise.race([load, new Promise((resolve) => window.setTimeout(resolve, 1500))]);
+}
+
 async function boot() {
-  const [content, settings, version] = await Promise.all([
+  const [, content, settings, version] = await Promise.all([
+    fontsReady(),
     loadJson('assets/json/content.json'),
     loadJson('assets/json/settings.json'),
     loadJson('assets/json/version.json')
@@ -59,17 +72,20 @@ async function boot() {
 
   applyDesignTokens(settings);
   renderAll(content, settings);
-  initNav(content);
+  document.documentElement.classList.add('is-ready');
+  initNav(content, settings);
   initFilters(content, settings);
   initDialogs(content, settings);
   initContact(content, settings);
   initMotion(settings);
+  initEffects(settings);
   initWelcome(content, settings);
   initPwa(content, settings, version);
 }
 
 boot().catch((error) => {
   console.error(error);
+  document.documentElement.classList.add('is-ready');
   const main = qs('#main');
   if (main) {
     main.innerHTML = `

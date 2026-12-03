@@ -52,10 +52,16 @@
     "representativeBadge": "Representative scope",
     "toolFamiliarityLabel": "Platform familiarity",
     "welcome": {
+      "kicker": "A note from Aneesa",
       "title": "A thoughtful introduction.",
       "message": "Explore my approach to business development, client relationships, and coordinated delivery. When something resonates, let's talk.",
+      "mediaTitle": "Welcome",
+      "mediaTag": "Business Development · Islamabad",
       "actionLabel": "Explore my expertise",
       "actionHref": "#services",
+      "secondaryLabel": "Let's talk",
+      "secondaryHref": "#contact",
+      "laterLabel": "Maybe later",
       "dismissLabel": "Dismiss welcome"
     },
     "pwa": {
@@ -110,6 +116,20 @@
     "description": "I help businesses approach the right prospects, shape thoughtful proposals, and nurture client relationships—with clear communication at every step.",
     "primaryAction": { "label": "Let's talk business", "href": "#contact" },
     "secondaryAction": { "label": "Explore my expertise", "href": "#services" },
+    "copyEmailLabel": "Copy email",
+    "links": [
+      { "label": "Browse tools & platforms", "href": "#tools" },
+      { "label": "See my experience", "href": "#experience" }
+    ],
+    "chips": ["B2B Outreach", "Proposals", "CRM"],
+    "tile": { "small": "01", "text": "BD" },
+    "badge": { "title": "Islamabad · EST-aligned", "text": "International collaboration" },
+    "stats": [
+      { "source": "experience.items", "label": "Professional roles" },
+      { "source": "about.coreExpertise", "label": "Core expertise areas" },
+      { "source": "tools.items", "label": "Platforms & tools" }
+    ],
+    "scrollLabel": "Scroll to the About section",
     "portraitCaption": "A considered approach to meaningful business relationships."
   },
   "about": {
@@ -204,6 +224,7 @@
     "items": [
       {
         "id": "lead-generation",
+        "icon": "target",
         "title": "B2B prospect research",
         "summary": "Bring focus to your pipeline with relevant businesses, useful context, and a clear reason to connect.",
         "directResponsibilities": ["Clarify the target customer and qualification criteria.", "Research prospective businesses and organize relevant contact context.", "Prepare an actionable prospect list for review."],
@@ -212,6 +233,7 @@
       },
       {
         "id": "client-acquisition",
+        "icon": "send",
         "title": "Outreach & client acquisition",
         "summary": "Start better conversations through relevant LinkedIn and email outreach, with follow-ups that feel personal.",
         "directResponsibilities": ["Shape outreach around the prospect's context and your offer.", "Prepare personalized messages and follow-up sequences.", "Track replies and coordinate the next conversation."],
@@ -220,6 +242,7 @@
       },
       {
         "id": "bids-proposals",
+        "icon": "file",
         "title": "Freelance bids & proposals",
         "summary": "Translate a client's brief into a relevant, well-structured proposal with a clear path to the next discussion.",
         "directResponsibilities": ["Review opportunities for fit with the offered service.", "Tailor bids and proposals to the client's stated needs.", "Manage clarifications and follow-up communication."],
@@ -228,6 +251,7 @@
       },
       {
         "id": "account-management",
+        "icon": "users",
         "title": "Client relationships & CRM",
         "summary": "Keep the relationship moving with organized account context, attentive communication, and visible next steps.",
         "directResponsibilities": ["Organize client records, pipeline stages, and follow-up tasks.", "Maintain clear account communication and meeting notes.", "Track open questions, commitments, and next actions."],
@@ -236,6 +260,7 @@
       },
       {
         "id": "project-coordination",
+        "icon": "layers",
         "title": "Scoping & delivery coordination",
         "summary": "Create a clearer handoff between what a client needs and what a specialist team will deliver.",
         "directResponsibilities": ["Capture requirements and clarify business priorities.", "Coordinate onboarding, responsibilities, and communication.", "Keep client questions and delivery-team updates connected."],
@@ -244,6 +269,7 @@
       },
       {
         "id": "growth-operations",
+        "icon": "chart",
         "title": "Growth & administrative support",
         "summary": "Give the day-to-day work behind growth more structure, from research and coordination to practical administrative follow-through.",
         "directResponsibilities": ["Organize business research, operational tasks, and priorities.", "Support virtual administration and cross-team follow-ups.", "Coordinate growth-related requests and status updates."],
@@ -441,7 +467,7 @@
       {
         "id": "bit-cgpa",
         "educationId": "bit",
-        "label": "BIT CGPA",
+        "label": "BS Information Technology CGPA",
         "value": 3.73,
         "maximum": 4,
         "decimalPlaces": 2,
@@ -479,6 +505,15 @@
       "submitLabel": "Open email app",
       "privacyNote": "This form opens your email app. Nothing is sent or stored by this website.",
       "subjectRequired": "Please add a subject.",
+      "nameLabel": "Your name",
+      "namePlaceholder": "Your full name",
+      "emailLabel": "Your email",
+      "emailPlaceholder": "you@company.com",
+      "subjectOptional": "(optional)",
+      "nameRequired": "Please enter your name.",
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Please enter a valid email address.",
+      "messageTooShort": "Please write a message of at least 10 characters.",
       "messageRequired": "Please add a short message.",
       "subjectTooLong": "Please keep the subject within 160 characters.",
       "messageTooLong": "Please keep the message within 2,000 characters.",
@@ -490,7 +525,18 @@
     "signature": "Considered conversations. Meaningful connections.",
     "copyright": "2026 Aneesa Tariq. All rights reserved.",
     "disclaimer": "Business Development & Client Acquisition Specialist · Islamabad, Pakistan · Developed by Inixio Technologies",
-    "backToTopLabel": "Back to the beginning"
+    "backToTopLabel": "Back to the beginning",
+    "about": "Business development and client acquisition support for international teams, with a clear line between direct expertise and coordinated specialist delivery.",
+    "quickLinksTitle": "Explore",
+    "contactTitle": "Get in touch",
+    "links": [
+      { "label": "About", "href": "#about" },
+      { "label": "Services", "href": "#services" },
+      { "label": "Experience", "href": "#experience" },
+      { "label": "Tools & platforms", "href": "#tools" },
+      { "label": "Education", "href": "#education" },
+      { "label": "Contact", "href": "#contact" }
+    ]
   },
   "inixioProfile": {
     "name": "Inixio Technologies",

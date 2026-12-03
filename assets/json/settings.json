@@ -10,21 +10,22 @@
       "bg": "#070B12",
       "bgElevated": "#0D1520",
       "bgSoft": "#121C2A",
-      "surface": "#162334",
-      "border": "rgba(148, 178, 214, 0.16)",
-      "text": "#F4F7FB",
-      "textMuted": "#A7B6C9",
+      "surface": "#101B2B",
+      "border": "rgba(148, 178, 214, 0.14)",
+      "text": "#EEF3FA",
+      "textMuted": "#A3B3C8",
       "navy": "#0B1F38",
-      "royal": "#1E4FD6",
+      "royal": "#2F63EA",
       "cyan": "#2ED3E8",
-      "gold": "#D4B56A",
+      "gold": "#D9B968",
       "white": "#FFFFFF",
       "focus": "#5CE1FF",
-      "danger": "#F07178"
+      "danger": "#FF8A91"
     },
     "typography": {
-      "display": "Syne",
-      "body": "Manrope"
+      "heading": "\"Outfit\", \"Segoe UI\", system-ui, -apple-system, \"Helvetica Neue\", Arial, sans-serif",
+      "body": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"Cascadia Mono\", \"SFMono-Regular\", Menlo, Consolas, monospace"
     }
   },
   "features": {
@@ -38,6 +39,10 @@
     "contactComposer": true,
     "backToTop": true,
     "pwa": true,
+    "parallax": true,
+    "tilt": true,
+    "cursorSpotlight": true,
+    "scrollProgress": true,
     "verifiedMetrics": false,
     "telemetry": false
   },
@@ -47,17 +52,17 @@
   "welcomePopup": {
     "enabled": true,
     "display": "first-visit",
-    "delayMs": 1800,
+    "delayMs": 3000,
     "storageKey": "aneesa-shell:v1",
     "dismissible": true,
-    "modal": false,
-    "stealFocus": false,
+    "modal": true,
+    "stealFocus": true,
     "storageFailureBehavior": "session-only"
   },
   "motion": {
     "respectReducedMotion": true,
-    "revealDurationMs": 600,
-    "counterDurationMs": 900
+    "revealDurationMs": 700,
+    "counterDurationMs": 1500
   },
   "contact": {
     "mode": "mailto",
@@ -150,15 +155,15 @@
       }
     },
     "fonts": {
-      "syne": {
-        "src": "assets/fonts/syne-latin-variable.woff2",
+      "outfit": {
+        "src": "assets/fonts/outfit-latin-variable.woff2",
         "type": "font/woff2",
-        "family": "Syne"
+        "family": "Outfit"
       },
-      "manrope": {
-        "src": "assets/fonts/manrope-latin-variable.woff2",
+      "inter": {
+        "src": "assets/fonts/inter-latin-variable.woff2",
         "type": "font/woff2",
-        "family": "Manrope"
+        "family": "Inter"
       }
     },
     "icons": {

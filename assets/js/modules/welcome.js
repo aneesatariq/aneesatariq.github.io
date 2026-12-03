@@ -1,4 +1,4 @@
-import { qs, setHtml, escapeHtml } from './utils.js';
+import { escapeHtml as esc, icon, pictureMarkup, qs } from './utils.js';
 
 function readStore(key, fallbackMode) {
   try {
@@ -18,13 +18,12 @@ function readStore(key, fallbackMode) {
 function writeStore(key, value, fallbackMode) {
   try {
     window.localStorage.setItem(key, value);
-    return;
   } catch {
     if (fallbackMode === 'session-only') {
       try {
         window.sessionStorage.setItem(key, value);
       } catch {
-        // Ignore storage failures; popup can still show once per page load.
+        // Storage unavailable; the popup simply shows once per page load.
       }
     }
   }
@@ -35,37 +34,58 @@ export function initWelcome(content, settings) {
   const config = settings.welcomePopup || {};
   if (config.enabled === false) return;
 
-  const root = qs('[data-welcome]');
-  if (!root) return;
+  const dialog = qs('[data-welcome-dialog]');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
 
   const key = `${config.storageKey || 'aneesa-shell:v1'}:welcome-dismissed`;
   if (config.display === 'first-visit' && readStore(key, config.storageFailureBehavior)) return;
 
   const ui = content.ui?.welcome || {};
-  setHtml(
-    root,
-    `
-      <h2>${escapeHtml(ui.title || 'Welcome')}</h2>
-      <p>${escapeHtml(ui.message || '')}</p>
-      <div class="welcome__actions">
-        <a class="btn btn--primary btn--small" href="${escapeHtml(ui.actionHref || '#services')}" data-welcome-action>${escapeHtml(ui.actionLabel || 'Explore')}</a>
-        <button class="btn btn--ghost btn--small" type="button" data-welcome-dismiss>${escapeHtml(ui.dismissLabel || 'Dismiss')}</button>
+  const hero = settings.assets?.images?.hero;
+
+  dialog.innerHTML = `
+    <button class="welcome-close" type="button" data-welcome-dismiss aria-label="${esc(ui.dismissLabel || 'Dismiss welcome')}">${icon('close')}</button>
+    <div class="welcome-layout">
+      <div class="welcome-media" aria-hidden="true">
+        ${pictureMarkup(hero ? { ...hero, alt: '' } : null)}
+        <div class="welcome-media-copy"><strong>${esc(ui.mediaTitle || 'Welcome')}</strong><span>${esc(ui.mediaTag || '')}</span></div>
       </div>
-    `
-  );
+      <div class="welcome-body">
+        <p class="welcome-kicker">${esc(ui.kicker || '')}</p>
+        <h2 id="welcome-title">${esc(ui.title || 'Welcome')}</h2>
+        <p>${esc(ui.message || '')}</p>
+        <div class="welcome-actions">
+          <a class="btn btn--gold btn--small" href="${esc(ui.actionHref || '#services')}" data-welcome-go>${esc(ui.actionLabel || 'Explore')}${icon('arrow', 'icon-arrow')}</a>
+          <a class="btn btn--ghost btn--small" href="${esc(ui.secondaryHref || '#contact')}" data-welcome-go>${esc(ui.secondaryLabel || "Let's talk")}</a>
+        </div>
+        <button class="welcome-later" type="button" data-welcome-dismiss>${esc(ui.laterLabel || 'Maybe later')}</button>
+      </div>
+    </div>`;
 
-  const show = () => {
-    root.hidden = false;
+  const root = document.documentElement;
+  let opener = null;
+
+  const close = () => {
+    if (dialog.open) dialog.close();
   };
 
-  const dismiss = () => {
-    root.hidden = true;
+  dialog.addEventListener('close', () => {
+    root.classList.remove('is-locked');
     writeStore(key, '1', config.storageFailureBehavior);
-  };
-
-  root.addEventListener('click', (event) => {
-    if (event.target.closest('[data-welcome-dismiss], [data-welcome-action]')) dismiss();
+    if (opener && document.contains(opener)) opener.focus({ preventScroll: true });
   });
 
-  window.setTimeout(show, config.delayMs || 1800);
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) close();
+    else if (event.target.closest('[data-welcome-dismiss], [data-welcome-go]')) close();
+  });
+
+  window.setTimeout(() => {
+    // Skip if another dialog is already open or the visitor is mid-interaction.
+    if (qs('dialog[open]')) return;
+    opener = document.activeElement;
+    root.classList.add('is-locked');
+    dialog.showModal();
+    qs('.welcome-actions .btn', dialog)?.focus({ preventScroll: true });
+  }, config.delayMs ?? 3000);
 }

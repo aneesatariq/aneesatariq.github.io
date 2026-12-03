@@ -1,88 +1,148 @@
-# Aneesa Tariq — Portfolio
+# Aneesa Tariq
 
-Premium personal portfolio for **Aneesa Tariq**, Business Development & Client Acquisition Specialist (Islamabad, Pakistan).
+**Freelance Bidder | Project Acquisition Specialist | Client Communication Specialist**  
+Business Development Executive · Islamabad, Pakistan · International Collaboration · EST-aligned hours
 
-Live site: [https://aneesatariq.github.io/](https://aneesatariq.github.io/)
+Portfolio: [https://aneesatariq.github.io/](https://aneesatariq.github.io/)  
+Email: [aneesaa.tariq@gmail.com](mailto:aneesaa.tariq@gmail.com)
 
-Built with HTML5, CSS3, vanilla ES modules, JSON-driven content, and a Progressive Web App shell. No frameworks or build tools.
+---
 
-## Local preview
+## About
 
-Serve the project root over HTTP (required for ES modules, fetch, and the service worker):
+Aneesa Tariq is a Freelance Bidding and Project Acquisition Specialist with experience managing the full bidding and client communication process on Freelancer.com. Her work centres on identifying suitable projects, submitting professional and customised proposals, speaking directly with potential clients, clarifying requirements, negotiating terms, and securing project awards.
+
+She specialises in connecting clients with the right services by understanding project needs and coordinating with suitable professionals or teams. From the first bid through discussions, follow-ups, budget conversations, and final award, she owns the communication and acquisition side of the engagement.
+
+She does **not** present specialist delivery work (design, development, marketing execution, and similar) as her own technical craft. When a project needs that kind of implementation, she coordinates with the appropriate delivery specialists.
+
+### Strengths
+
+- Persuasive proposal writing  
+- Client relationship building  
+- Clear written and spoken communication  
+- Project requirement analysis  
+- Negotiation and consistent follow-ups  
+
+### Objective
+
+Convert suitable project opportunities into successful awards, build long-term client relationships, and help businesses grow through the right professional connections.
+
+---
+
+## Projects she hunts and brings
+
+Recruiters often ask which project types she brings. Aneesa hunts and secures opportunities across:
+
+| Category | Category |
+| --- | --- |
+| Web Development | E-commerce |
+| Graphics | Video Editing |
+| Digital Marketing | Data Entry |
+| Virtual Assistant | SEO |
+
+---
+
+## Direct expertise
+
+- Freelance bidding and tailored proposals  
+- Project hunting and opportunity selection  
+- Client communication and negotiation  
+- International project acquisition  
+- Client relationships and account follow-up  
+- Scoping, onboarding, and project coordination  
+- Virtual teams and delivery coordination  
+- Virtual and administrative operations  
+
+---
+
+## How she can support you
+
+1. **Project hunting & opportunity selection** — shortlist suitable freelance projects across the categories above.  
+2. **Freelance bids & proposals** — customised proposals with a clear path to discussion and award.  
+3. **Client communication & follow-up** — replies, requirement notes, negotiation, and steady follow-ups.  
+4. **Scoping & delivery coordination** — clearer handoffs between client needs and specialist delivery.  
+5. **Acquisition support & administration** — structure for the day-to-day work behind project acquisition.  
+
+Specialised creative, technical, advertising, or commerce implementation is scoped with the relevant delivery team.
+
+---
+
+## Experience (overview)
+
+| Period | Organisation | Role |
+| --- | --- | --- |
+| June 2026–Present | FixIT Consul-Tech, LLC | Bidding & Client Communication |
+| Dec 2023–Dec 2025 | Freelancer.com & Upwork | Freelance Bidding & Project Acquisition |
+| Feb 2025–May 2025 | Cyber Soft Vantage (CSV) | Sales Executive |
+
+Dates are shown as supplied; overlapping periods are retained. Professional freelance performance metrics remain unpublished pending verification.
+
+---
+
+## Education
+
+| Qualification | Institution | Period | Result |
+| --- | --- | --- | --- |
+| Bachelor of Information Technology (BIT) | The Islamia University of Bahawalpur | 2019–2023 | CGPA 3.73 / 4.00 |
+| Intermediate in Computer Science | BISE DG Khan (Rashid Girls College Alipur) | 2017–2019 | 934 / 1100 |
+| Matriculation (Science Group) | BISE DG Khan (High Aims Public School Alipur) | 2015–2017 | 1012 / 1100 |
+
+---
+
+## Languages & tools
+
+**Languages:** English, Urdu  
+
+**Freelance platforms:** Freelancer.com, Upwork, Fiverr  
+
+**Communication:** Microsoft Teams, Slack, Output Messenger  
+
+**Productivity:** Microsoft Excel, Google Sheets  
+
+Listed tools indicate familiarity only—not certification or specialist delivery ownership.
+
+---
+
+## Contact
+
+- **Email:** [aneesaa.tariq@gmail.com](mailto:aneesaa.tariq@gmail.com)  
+- **Location:** Islamabad, Pakistan  
+- **Collaboration:** International  
+- **Working context:** EST-aligned hours  
+
+The portfolio contact form opens the visitor’s email app via `mailto:`. Nothing is stored or sent by the website.
+
+---
+
+## This repository
+
+This repo is Aneesa’s personal portfolio PWA: vanilla HTML5, CSS3, ES modules, and JSON-driven content. No frameworks or build step.
+
+| Path | Purpose |
+| --- | --- |
+| [`assets/json/content.json`](assets/json/content.json) | Profile, sections, services, portfolio scopes, tools, experience, education, UI copy |
+| [`assets/json/settings.json`](assets/json/settings.json) | Feature flags, design tokens, PWA and asset paths |
+| [`assets/json/version.json`](assets/json/version.json) | Release version for cache busting (currently `1.1.0`) |
+| [`sw.js`](sw.js) | Service worker — keep `VERSION` in sync with `version.json` |
+
+### Local preview
+
+Serve the project root over HTTP (required for modules, fetch, and the service worker):
 
 ```bash
-# Python
 python -m http.server 8080
-
-# Node
-npx serve .
-
-# Laragon / Apache
-# Point the vhost document root at this folder, then open the site URL.
+# or: npx serve .
 ```
 
 Open `http://localhost:8080/` (or your Laragon host).
 
-## Content management
+### Deploy
 
-All portfolio copy and structure live in JSON:
+Built for GitHub Pages with relative asset paths. After content changes, bump `version.json` and `sw.js` `VERSION`, then push the branch that serves `index.html` at the site root.
 
-| File | Purpose |
-|------|---------|
-| [`assets/json/content.json`](assets/json/content.json) | Profile, nav, sections, services, portfolio scopes, tools, experience, education, contact, UI strings, Inixio credit |
-| [`assets/json/settings.json`](assets/json/settings.json) | Feature flags, design tokens, PWA, welcome popup, image/font paths |
-| [`assets/json/version.json`](assets/json/version.json) | Release version used for cache busting / SW updates |
-
-Edit JSON carefully (valid JSON only—no comments). After publishing content changes, bump `version` in `version.json` (currently `1.1.0`) and the `VERSION` constant in [`sw.js`](sw.js) so clients refresh cached shell assets.
-
-### Feature flags
-
-In `settings.json` → `features`:
-
-- `portfolioFilters`, `toolFilters`, `detailDialogs`
-- `scrollReveal`, `academicCounters`
-- `parallax`, `tilt`, `cursorSpotlight`, `scrollProgress` — visual effects (pointer-based ones only run on hover-capable fine pointers, and all are skipped under `prefers-reduced-motion`)
-- `welcomePopup`, `copyEmail`, `contactComposer`, `backToTop`
-- `pwa`
-- `verifiedMetrics` — keep `false` until freelance performance figures are verified for public use
-
-### Images
-
-Hero, about, and social images are wired in `settings.json` → `assets.images`. Replace files under `assets/image/covers/` and `assets/image/icons/` with final assets using the same filenames (or update the paths in settings / `manifest.json`).
-
-## Customization
-
-- **Colors:** `settings.json` → `design.colors`, mirrored in [`assets/css/tokens.css`](assets/css/tokens.css)
-- **Typography:** `settings.json` → `design.typography` (`heading`, `body`, `mono` stacks, applied as CSS variables). Outfit (headings) and Inter (body) are self-hosted variable fonts in [`assets/fonts/`](assets/fonts/); mono uses the system stack `ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace`.
-- **Sections:** rendered by [`assets/js/modules/render.js`](assets/js/modules/render.js) from `content.json`
-- **Interactions:** modules under [`assets/js/modules/`](assets/js/modules/) — `nav` (sticky header, scroll progress, scroll-spy), `motion` (reveals, counters), `effects` (parallax, card spotlight, portrait tilt), `welcome` (first-visit modal), `contact` (validated `mailto:` composer)
-
-## PWA
-
-- [`manifest.json`](manifest.json) — install metadata (relative `start_url` / `scope` for GitHub Pages)
-- [`sw.js`](sw.js) — network-first navigations, versioned shell precache, offline fallback to [`offline.html`](offline.html)
-- Install / update banners are driven by `content.ui.pwa` and `settings.pwa`
-
-## GitHub Pages deployment
-
-1. Push this repository to GitHub (`aneesatariq/aneesatariq.github.io` or a project Pages repo).
-2. Enable **GitHub Pages** from the branch that contains `index.html` at the site root (or `/docs` if you choose that setup).
-3. Keep asset URLs relative (`./`) as configured in `settings.deployment`.
-4. Confirm `robots.txt`, `sitemap.xml`, and Open Graph URLs match the production host.
-5. After deploy, verify HTTPS, PWA installability, and that `sw.js` registers on the production origin.
-
-Apache / Laragon: [`.htaccess`](.htaccess) disables directory indexes. GitHub Pages ignores `.htaccess`; folder-level `assets/**/index.html` guards cover listing there.
-
-## Accessibility & SEO
-
-- Semantic landmarks, skip link, focus-visible styles, dialog keyboard support
-- `prefers-reduced-motion` respected for reveals and hero motion
-- Canonical URL, Open Graph / Twitter meta, JSON-LD `Person`, sitemap, robots
-
-## Contact note
-
-The contact composer opens the visitor’s email app via `mailto:`. Nothing is stored or sent by this website.
+---
 
 ## Credit
 
-Developed by [Inixio Technologies](https://inixiotechnologies.com).
+Portfolio developed by [Inixio Technologies](https://inixiotechnologies.com).

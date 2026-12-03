@@ -23,10 +23,11 @@
   "nav": [
     { "id": "home", "label": "Home" },
     { "id": "about", "label": "About" },
+    { "id": "expertise", "label": "Expertise" },
     { "id": "services", "label": "Services" },
+    { "id": "experience", "label": "Experience" },
     { "id": "portfolio", "label": "Portfolio" },
     { "id": "tools", "label": "Tools" },
-    { "id": "experience", "label": "Experience" },
     { "id": "education", "label": "Education" },
     { "id": "contact", "label": "Contact" }
   ],
@@ -137,13 +138,54 @@
     "languagesTitle": "Languages",
     "languages": [
       { "id": "en", "name": "English" },
-      { "id": "ur", "name": "Urdu" }
+      { "id": "ur", "name": "Urdu" },
+      { "id": "skr", "name": "Saraiki" }
     ],
     "internationalCollaboration": {
       "title": "Across borders. In sync.",
       "description": "International client communication and remote team coordination, with EST-aligned working hours to support productive conversations.",
       "schedulingNote": "Specific meeting times and project arrangements are agreed directly."
     }
+  },
+  "achievements": {
+    "eyebrow": "Milestones that matter",
+    "title": "Credibility built through care and consistency.",
+    "description": "Academic results presented as verified milestones. Professional freelance performance figures remain unpublished pending verification.",
+    "qualitative": [
+      {
+        "id": "relationship-led-growth",
+        "title": "Relationship-led growth",
+        "description": "Experience spanning B2B outreach, freelance bidding, account management, and coordinated delivery handoffs."
+      },
+      {
+        "id": "international-collaboration",
+        "title": "International collaboration",
+        "description": "Comfortable working with remote teams and clients across time zones, with EST-aligned availability."
+      },
+      {
+        "id": "clear-handoffs",
+        "title": "Clear handoffs",
+        "description": "Focus on scoping conversations and keeping clients and specialist teams aligned on next steps."
+      }
+    ]
+  },
+  "expertise": {
+    "eyebrow": "Direct expertise",
+    "title": "Where I lead. Where I coordinate.",
+    "description": "Business development, outreach, and relationship work I own directly—supported by specialist teams when implementation requires it.",
+    "skillsTitle": "Capability focus",
+    "skills": [
+      "B2B lead generation",
+      "International client acquisition",
+      "LinkedIn & email outreach",
+      "Freelance bidding",
+      "Proposal writing",
+      "Account management",
+      "CRM & pipeline hygiene",
+      "Project scoping",
+      "Delivery coordination",
+      "Virtual operations"
+    ]
   },
   "services": {
     "eyebrow": "How I can support you",

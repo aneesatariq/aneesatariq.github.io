@@ -1,32 +1,87 @@
-# Aneesa Tariq
+# Aneesa Tariq — Portfolio
 
-**Business Development & Client Acquisition Specialist**  
-Islamabad, Pakistan
+Premium personal portfolio for **Aneesa Tariq**, Business Development & Client Acquisition Specialist (Islamabad, Pakistan).
 
-## About
+Live site: [https://aneesatariq.github.io/](https://aneesatariq.github.io/)
 
-Aneesa helps businesses find and engage prospective clients. She researches B2B opportunities, tailors outreach and proposals to each prospect, and keeps track of follow-ups. Once a conversation moves toward a project, she helps clarify the scope and coordinates the handoff between the client and delivery team.
+Built with HTML5, CSS3, vanilla ES modules, JSON-driven content, and a Progressive Web App shell. No frameworks or build tools.
 
-## Areas of focus
+## Local preview
 
-- **B2B prospect research and outreach.** Identify relevant companies and contacts, prepare personalized messages, and follow up on active opportunities.
-- **Freelance bidding and proposals.** Review project briefs and prepare bids and proposals that respond to the client's requirements.
-- **Client relationships and CRM.** Organize contact records, track conversations, and keep next steps clear for clients and colleagues.
-- **Scoping and delivery coordination.** Capture client requirements and coordinate with specialists when a project needs technical input.
+Serve the project root over HTTP (required for ES modules, fetch, and the service worker):
 
-## Professional experience
+```bash
+# Python
+python -m http.server 8080
 
-- **FixIT Consul-Tech, LLC** — Bidding & Client Communication, June 2026–present.
-- **Freelancer.com and Upwork** — Freelance Business Development & Account Management, December 2023–December 2025.
-- **Cyber Soft Vantage** — Sales Executive, February–May 2025.
+# Node
+npx serve .
 
-## Education
+# Laragon / Apache
+# Point the vhost document root at this folder, then open the site URL.
+```
 
-- **Bachelor of Information Technology**, The Islamia University of Bahawalpur, 2019–2023.
-- **Intermediate in Computer Science**, Rashid Girls College Alipur, 2017–2019.
+Open `http://localhost:8080/` (or your Laragon host).
 
-## Contact
+## Content management
 
-Aneesa speaks English and Urdu, collaborates with international teams, and works hours aligned with U.S. Eastern Time.
+All portfolio copy and structure live in JSON:
 
-[View portfolio](https://aneesatariq.github.io/) · [Email Aneesa](mailto:aneesaa.tariq@gmail.com)
+| File | Purpose |
+|------|---------|
+| [`assets/json/content.json`](assets/json/content.json) | Profile, nav, sections, services, portfolio scopes, tools, experience, education, contact, UI strings, Inixio credit |
+| [`assets/json/settings.json`](assets/json/settings.json) | Feature flags, design tokens, PWA, welcome popup, image/font paths |
+| [`assets/json/version.json`](assets/json/version.json) | Release version used for cache busting / SW updates |
+
+Edit JSON carefully (valid JSON only—no comments). After publishing content changes, bump `version` in `version.json` and the `VERSION` constant in [`sw.js`](sw.js) so clients refresh cached shell assets.
+
+### Feature flags
+
+In `settings.json` → `features`:
+
+- `portfolioFilters`, `toolFilters`, `detailDialogs`
+- `scrollReveal`, `academicCounters`
+- `welcomePopup`, `copyEmail`, `contactComposer`, `backToTop`
+- `pwa`
+- `verifiedMetrics` — keep `false` until freelance performance figures are verified for public use
+
+### Images
+
+Hero, about, and social images are wired in `settings.json` → `assets.images`. Replace files under `assets/image/covers/` and `assets/image/icons/` with final assets using the same filenames (or update the paths in settings / `manifest.json`).
+
+## Customization
+
+- **Colors / type:** `settings.json` → `design`, mirrored in [`assets/css/tokens.css`](assets/css/tokens.css)
+- **Fonts:** self-hosted in [`assets/fonts/`](assets/fonts/) (`Syne` display, `Manrope` body)
+- **Sections:** rendered by [`assets/js/modules/render.js`](assets/js/modules/render.js) from `content.json`
+- **Interactions:** modules under [`assets/js/modules/`](assets/js/modules/)
+
+## PWA
+
+- [`manifest.json`](manifest.json) — install metadata (relative `start_url` / `scope` for GitHub Pages)
+- [`sw.js`](sw.js) — network-first navigations, versioned shell precache, offline fallback to [`offline.html`](offline.html)
+- Install / update banners are driven by `content.ui.pwa` and `settings.pwa`
+
+## GitHub Pages deployment
+
+1. Push this repository to GitHub (`aneesatariq/aneesatariq.github.io` or a project Pages repo).
+2. Enable **GitHub Pages** from the branch that contains `index.html` at the site root (or `/docs` if you choose that setup).
+3. Keep asset URLs relative (`./`) as configured in `settings.deployment`.
+4. Confirm `robots.txt`, `sitemap.xml`, and Open Graph URLs match the production host.
+5. After deploy, verify HTTPS, PWA installability, and that `sw.js` registers on the production origin.
+
+Apache / Laragon: [`.htaccess`](.htaccess) disables directory indexes. GitHub Pages ignores `.htaccess`; folder-level `assets/**/index.html` guards cover listing there.
+
+## Accessibility & SEO
+
+- Semantic landmarks, skip link, focus-visible styles, dialog keyboard support
+- `prefers-reduced-motion` respected for reveals and hero motion
+- Canonical URL, Open Graph / Twitter meta, JSON-LD `Person`, sitemap, robots
+
+## Contact note
+
+The contact composer opens the visitor’s email app via `mailto:`. Nothing is stored or sent by this website.
+
+## Credit
+
+Developed by [Inixio Technologies](https://inixiotechnologies.com).

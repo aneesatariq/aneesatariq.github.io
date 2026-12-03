@@ -7,11 +7,24 @@
   },
   "design": {
     "colors": {
-      // Colors here if need to set
+      "bg": "#070B12",
+      "bgElevated": "#0D1520",
+      "bgSoft": "#121C2A",
+      "surface": "#162334",
+      "border": "rgba(148, 178, 214, 0.16)",
+      "text": "#F4F7FB",
+      "textMuted": "#A7B6C9",
+      "navy": "#0B1F38",
+      "royal": "#1E4FD6",
+      "cyan": "#2ED3E8",
+      "gold": "#D4B56A",
+      "white": "#FFFFFF",
+      "focus": "#5CE1FF",
+      "danger": "#F07178"
     },
     "typography": {
-      "display": "",
-      "body": ""
+      "display": "Syne",
+      "body": "Manrope"
     }
   },
   "features": {
@@ -32,7 +45,7 @@
     "enabled": false
   },
   "welcomePopup": {
-    "enabled": false,
+    "enabled": true,
     "display": "first-visit",
     "delayMs": 1800,
     "storageKey": "aneesa-shell:v1",
@@ -65,8 +78,8 @@
     "scope": ".",
     "display": "standalone",
     "orientation": "any",
-    "themeColor": "#0B1F38",
-    "backgroundColor": "#F7F6F2",
+    "themeColor": "#070B12",
+    "backgroundColor": "#070B12",
     "cacheNamespace": "aneesa-tariq-portfolio",
     "scopeCacheByDeployment": true,
     "install": {
@@ -80,9 +93,9 @@
       "reloadAfterActivation": true
     },
     "offline": {
-      "enabled": false,
+      "enabled": true,
       "cacheOriginalImages": false,
-      "maxPrecacheBytes": 0
+      "maxPrecacheBytes": 2500000
     },
     "telemetry": false
   },
@@ -137,9 +150,15 @@
       }
     },
     "fonts": {
+      "syne": {
+        "src": "assets/fonts/syne-latin-variable.woff2",
+        "type": "font/woff2",
+        "family": "Syne"
+      },
       "manrope": {
         "src": "assets/fonts/manrope-latin-variable.woff2",
-        "type": "font/woff2"
+        "type": "font/woff2",
+        "family": "Manrope"
       }
     },
     "icons": {

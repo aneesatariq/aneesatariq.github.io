@@ -1,0 +1,92 @@
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity var(--reveal-duration) var(--ease-out), transform var(--reveal-duration) var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero__brand,
+.hero__title,
+.hero__description,
+.hero__meta,
+.hero__actions,
+.hero__visual {
+  animation: rise-in 800ms var(--ease-out) both;
+}
+
+.hero__title {
+  animation-delay: 80ms;
+}
+
+.hero__description {
+  animation-delay: 140ms;
+}
+
+.hero__meta {
+  animation-delay: 200ms;
+}
+
+.hero__actions {
+  animation-delay: 260ms;
+}
+
+.hero__visual {
+  animation-delay: 180ms;
+}
+
+.interactive-card:active {
+  transform: translateY(-1px) scale(0.995);
+}
+
+.stat-card__value {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(46, 211, 232, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(46, 211, 232, 0);
+  }
+}
+
+.meta-chip__dot {
+  animation: pulse-glow 2.4s var(--ease-soft) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero__brand,
+  .hero__title,
+  .hero__description,
+  .hero__meta,
+  .hero__actions,
+  .hero__visual,
+  .meta-chip__dot {
+    animation: none !important;
+  }
+}

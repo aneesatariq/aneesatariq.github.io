@@ -530,6 +530,7 @@ export function renderFooter(content) {
           <ul>
             <li><a href="mailto:${esc(profile.email)}">${esc(profile.email)}</a></li>
             <li><span style="color:var(--color-text-muted);font-size:var(--fs-sm)">${esc(profile.location?.label || '')}</span></li>
+            <li><span style="color:var(--color-text-muted);font-size:var(--fs-sm)">${esc(profile.collaboration || 'International Collaboration')}</span></li>
             <li><span style="color:var(--color-text-muted);font-size:var(--fs-sm)">${esc(profile.workingHours || '')}</span></li>
           </ul>
         </div>

@@ -353,22 +353,22 @@
   "tools": {
     "eyebrow": "Tools & platforms",
     "title": "Familiar platforms. Purposeful workflows.",
-    "description": "Platforms I work with for freelance bidding, project acquisition, and marketplace collaboration. Listing means familiarity—not specialist technical certification or delivery ownership.",
+    "description": "Platforms I work with for freelance bidding, client communication, and day-to-day coordination. Listing means familiarity—not specialist technical certification or delivery ownership.",
     "disclaimer": "Listed platforms indicate familiarity only—not certification, endorsement, or a claim of specialist technical proficiency.",
     "categories": [
       { "id": "freelance", "label": "Freelance" },
-      { "id": "commerce", "label": "Commerce" },
-      { "id": "advertising", "label": "Advertising" }
+      { "id": "communication", "label": "Communication" },
+      { "id": "productivity", "label": "Productivity" }
     ],
     "items": [
       { "id": "freelancer", "name": "Freelancer.com", "categories": ["freelance"] },
       { "id": "upwork", "name": "Upwork", "categories": ["freelance"] },
       { "id": "fiverr", "name": "Fiverr", "categories": ["freelance"] },
-      { "id": "amazon", "name": "Amazon", "categories": ["commerce"] },
-      { "id": "ebay", "name": "eBay", "categories": ["commerce"] },
-      { "id": "etsy", "name": "Etsy", "categories": ["commerce"] },
-      { "id": "walmart", "name": "Walmart", "categories": ["commerce"] },
-      { "id": "meta-ads", "name": "Meta Ads", "categories": ["advertising"] }
+      { "id": "microsoft-teams", "name": "Microsoft Teams", "categories": ["communication"] },
+      { "id": "slack", "name": "Slack", "categories": ["communication"] },
+      { "id": "output-messenger", "name": "Output Messenger", "categories": ["communication"] },
+      { "id": "microsoft-excel", "name": "Microsoft Excel", "categories": ["productivity"] },
+      { "id": "google-sheets", "name": "Google Sheets", "categories": ["productivity"] }
     ]
   },
   "experience": {
@@ -530,7 +530,6 @@
       { "label": "About", "href": "#about" },
       { "label": "Services", "href": "#services" },
       { "label": "Experience", "href": "#experience" },
-      { "label": "Tools & platforms", "href": "#tools" },
       { "label": "Education", "href": "#education" },
       { "label": "Contact", "href": "#contact" }
     ]

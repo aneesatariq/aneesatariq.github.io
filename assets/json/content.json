@@ -1,15 +1,16 @@
 {
   "schemaVersion": "1.1.0",
   "meta": {
-    "title": "Aneesa Tariq | Business Development & Client Acquisition Specialist",
-    "description": "Aneesa Tariq is a business development and client acquisition specialist in Islamabad, Pakistan, focused on B2B lead generation, tailored outreach, proposals, and client coordination.",
+    "title": "Aneesa Tariq | Freelance Bidding & Project Acquisition Specialist",
+    "description": "Aneesa Tariq is a Freelance Bidder and Project Acquisition Specialist in Islamabad, Pakistan, focused on freelance bidding, client communication, and securing project awards across creative, web, and e-commerce categories.",
     "language": "en",
     "locale": "en_US"
   },
   "profile": {
     "name": "Aneesa Tariq",
     "initials": "AT",
-    "role": "Business Development & Client Acquisition Specialist",
+    "role": "Freelance Bidder | Project Acquisition Specialist | Client Communication Specialist",
+    "brandRole": "Business Development Executive",
     "email": "aneesaa.tariq@gmail.com",
     "location": {
       "city": "Islamabad",
@@ -18,7 +19,7 @@
     },
     "collaboration": "International Collaboration",
     "workingHours": "EST-Aligned Working Hours",
-    "summary": "Business development with a personal, considered approach: relevant prospects, tailored proposals, clear client communication, and thoughtful coordination from first conversation to delivery handoff."
+    "summary": "Freelance bidding and project acquisition with clear client communication: identifying suitable projects, submitting tailored proposals, negotiating terms, and coordinating the right specialists from first conversation to award."
   },
   "nav": [
     { "id": "home", "label": "Home" },
@@ -54,9 +55,9 @@
     "welcome": {
       "kicker": "A note from Aneesa",
       "title": "A thoughtful introduction.",
-      "message": "Explore my approach to business development, client relationships, and coordinated delivery. When something resonates, let's talk.",
+      "message": "Explore my approach to freelance bidding, project acquisition, and client communication. When something resonates, let's talk.",
       "mediaTitle": "Welcome",
-      "mediaTag": "Business Development · Islamabad",
+      "mediaTag": "Business Development Executive · Islamabad",
       "actionLabel": "Explore my expertise",
       "actionHref": "#services",
       "secondaryLabel": "Let's talk",
@@ -108,12 +109,12 @@
     }
   },
   "home": {
-    "eyebrow": "Business development. Human connection.",
-    "title": "Growth starts with the right connection.",
-        "accentText": "right connection.",
-        "portraitTag": "People first. Purpose always.",
-        "portraitTagDetail": "Research · Outreach · Relationships",
-    "description": "I help businesses approach the right prospects, shape thoughtful proposals, and nurture client relationships—with clear communication at every step.",
+    "eyebrow": "Freelance bidding. Project acquisition.",
+    "title": "The right project starts with the right bid.",
+    "accentText": "right bid.",
+    "portraitTag": "People first. Purpose always.",
+    "portraitTagDetail": "Bidding · Communication · Awards",
+    "description": "I identify suitable freelance projects, submit professional proposals, communicate with clients, and help secure awards—then coordinate the right specialists for delivery.",
     "primaryAction": { "label": "Let's talk business", "href": "#contact" },
     "secondaryAction": { "label": "Explore my expertise", "href": "#services" },
     "copyEmailLabel": "Copy email",
@@ -121,7 +122,7 @@
       { "label": "Browse tools & platforms", "href": "#tools" },
       { "label": "See my experience", "href": "#experience" }
     ],
-    "chips": ["B2B Outreach", "Proposals", "CRM"],
+    "chips": ["Freelance Bidding", "Proposals", "Client Communication"],
     "tile": { "small": "01", "text": "BD" },
     "badge": { "title": "Islamabad · EST-aligned", "text": "International collaboration" },
     "stats": [
@@ -130,29 +131,28 @@
       { "source": "tools.items", "label": "Platforms & tools" }
     ],
     "scrollLabel": "Scroll to the About section",
-    "portraitCaption": "A considered approach to meaningful business relationships."
+    "portraitCaption": "A considered approach to project acquisition and client communication."
   },
   "about": {
     "eyebrow": "The person behind the process",
-    "title": "Thoughtful outreach. Lasting relationships.",
+    "title": "Freelance bidding. Project acquisition. Clear communication.",
     "paragraphs": [
-      "I'm Aneesa Tariq, a business development and client acquisition specialist based in Islamabad, Pakistan. My experience spans B2B lead generation, international client acquisition, freelance bidding, account management, and client communication.",
-      "I bring structure to the conversations around growth: researching prospects, tailoring proposals, following up with care, and keeping clients and delivery teams aligned on what comes next.",
-      "My focus is the business and relationship side of a project. When a scope calls for specialized technical implementation, I coordinate with the appropriate delivery specialists rather than presenting their work as my own technical expertise."
+      "I am a Freelance Bidding and Project Acquisition Specialist with experience in managing the complete bidding and client communication process on Freelancer.com. My primary role is to identify suitable projects, submit professional and customised proposals, communicate directly with potential clients, understand their requirements, respond to queries, negotiate project terms, and successfully secure project awards.",
+      "I work across a focused set of project categories: Web Development, E-commerce, Graphics, Video Editing, Digital Marketing, Data Entry, Virtual Assistant, and SEO.",
+      "I specialise in connecting clients with the right services by understanding project requirements and coordinating with suitable professionals or teams. From the initial bid submission to ongoing discussions, follow-ups, budget negotiations, and final project award, I handle the communication and acquisition process professionally.",
+      "My strengths include persuasive proposal writing, client relationship building, effective communication, project requirement analysis, negotiation, and consistent follow-ups. My objective is to convert suitable project opportunities into successful project awards while building long-term relationships with clients and helping businesses grow through the right professional connections."
     ],
     "coreExpertiseTitle": "Core expertise",
-        "expertiseIntro": "The relationship side of business growth.",
-        "portraitCaption": "Aneesa Tariq · Islamabad, Pakistan",
+    "expertiseIntro": "The bidding and relationship side of project acquisition.",
+    "portraitCaption": "Aneesa Tariq · Islamabad, Pakistan",
     "coreExpertise": [
-      { "id": "b2b-development", "title": "B2B business development & lead generation" },
-      { "id": "international-acquisition", "title": "International client acquisition" },
-      { "id": "linkedin-email-outreach", "title": "LinkedIn & email outreach" },
       { "id": "bidding-proposals", "title": "Freelance bidding & tailored proposals" },
-      { "id": "client-relationships", "title": "Client relationships & account management" },
-      { "id": "pipeline-crm", "title": "Sales pipelines & CRM organization" },
+      { "id": "project-hunting", "title": "Project hunting & opportunity selection" },
+      { "id": "client-communication", "title": "Client communication & negotiation" },
+      { "id": "international-acquisition", "title": "International project acquisition" },
+      { "id": "client-relationships", "title": "Client relationships & account follow-up" },
       { "id": "scoping-onboarding", "title": "Scoping, onboarding & project coordination" },
       { "id": "virtual-delivery", "title": "Virtual teams & delivery coordination" },
-      { "id": "growth-support", "title": "Business growth support" },
       { "id": "virtual-operations", "title": "Virtual & administrative operations" }
     ],
     "languagesTitle": "Languages",
@@ -172,9 +172,9 @@
     "description": "Academic results presented as verified milestones. Professional freelance performance figures remain unpublished pending verification.",
     "qualitative": [
       {
-        "id": "relationship-led-growth",
-        "title": "Relationship-led growth",
-        "description": "Experience spanning B2B outreach, freelance bidding, account management, and coordinated delivery handoffs."
+        "id": "bidding-led-acquisition",
+        "title": "Bidding-led acquisition",
+        "description": "Experience spanning freelance bidding, customised proposals, client communication, negotiation, and coordinated delivery handoffs."
       },
       {
         "id": "international-collaboration",
@@ -184,23 +184,35 @@
       {
         "id": "clear-handoffs",
         "title": "Clear handoffs",
-        "description": "Focus on scoping conversations and keeping clients and specialist teams aligned on next steps."
+        "description": "Focus on understanding requirements and connecting clients with the right specialists for delivery."
       }
     ]
   },
   "expertise": {
     "eyebrow": "Direct expertise",
     "title": "Where I lead. Where I coordinate.",
-    "description": "Business development, outreach, and relationship work I own directly—supported by specialist teams when implementation requires it.",
+    "description": "Freelance bidding, project acquisition, and client communication I own directly—supported by specialist teams when implementation requires it.",
+    "projectCategoriesTitle": "Projects I hunt and bring",
+    "projectCategoriesLead": "Recruiters often ask which projects I bring. I hunt and secure opportunities across these categories, then coordinate with the right delivery specialists.",
+    "projectCategories": [
+      "Web Development",
+      "E-commerce",
+      "Graphics",
+      "Video Editing",
+      "Digital Marketing",
+      "Data Entry",
+      "Virtual Assistant",
+      "SEO"
+    ],
     "skillsTitle": "Capability focus",
     "skills": [
-      "B2B lead generation",
-      "International client acquisition",
-      "LinkedIn & email outreach",
       "Freelance bidding",
       "Proposal writing",
-      "Account management",
-      "CRM & pipeline hygiene",
+      "Project hunting",
+      "Client communication",
+      "Requirement analysis",
+      "Negotiation & follow-ups",
+      "International project acquisition",
       "Project scoping",
       "Delivery coordination",
       "Virtual operations"
@@ -208,54 +220,45 @@
   },
   "services": {
     "eyebrow": "How I can support you",
-    "title": "A considered partner for your next stage.",
-    "description": "Focused business-development support, shaped around your offer, your audience, and the way you work.",
-    "implementationNote": "I lead the business-development, communication, and coordination work described here. Specialized technical, creative, advertising, or commerce implementation is scoped with the appropriate delivery team.",
-        "process": {
-          "eyebrow": "A clear way forward",
-          "title": "Listen. Align. Move forward.",
-          "items": [
-            { "title": "Understand the opportunity", "description": "We start with your offer, the people you want to reach, and the support that would be useful." },
-            { "title": "Shape the right approach", "description": "We agree on priorities, responsibilities, and practical deliverables before work begins." },
-            { "title": "Keep the conversation moving", "description": "Clear follow-ups and thoughtful handoffs keep the business and delivery sides connected." }
-          ]
-        },
+    "title": "A considered partner for project acquisition.",
+    "description": "Focused freelance bidding and client-communication support, shaped around the projects you want to win and the way you deliver.",
+    "implementationNote": "I lead the bidding, communication, and coordination work described here. Specialized technical, creative, advertising, or commerce implementation is scoped with the appropriate delivery team.",
+    "process": {
+      "eyebrow": "A clear way forward",
+      "title": "Find. Bid. Secure. Hand off.",
+      "items": [
+        { "title": "Identify the right opportunities", "description": "We clarify the categories and briefs that fit, then shortlist suitable freelance projects to pursue." },
+        { "title": "Shape a strong proposal", "description": "I prepare a professional, customised bid and handle client questions, clarifications, and negotiations." },
+        { "title": "Secure the award and coordinate next steps", "description": "Clear follow-ups and thoughtful handoffs keep the client and delivery specialists aligned after the award." }
+      ]
+    },
     "items": [
       {
-        "id": "lead-generation",
+        "id": "project-hunting",
         "icon": "target",
-        "title": "B2B prospect research",
-        "summary": "Bring focus to your pipeline with relevant businesses, useful context, and a clear reason to connect.",
-        "directResponsibilities": ["Clarify the target customer and qualification criteria.", "Research prospective businesses and organize relevant contact context.", "Prepare an actionable prospect list for review."],
-        "coordinatedSupport": ["Specialist data enrichment or technical research workflows, when required and agreed."],
-        "proposedDeliverables": ["Target-customer research brief", "Organized prospect shortlist", "Qualification notes and next-step recommendations"]
-      },
-      {
-        "id": "client-acquisition",
-        "icon": "send",
-        "title": "Outreach & client acquisition",
-        "summary": "Start better conversations through relevant LinkedIn and email outreach, with follow-ups that feel personal.",
-        "directResponsibilities": ["Shape outreach around the prospect's context and your offer.", "Prepare personalized messages and follow-up sequences.", "Track replies and coordinate the next conversation."],
-        "coordinatedSupport": ["Email infrastructure, deliverability, or automation setup by the appropriate specialist."],
-        "proposedDeliverables": ["Outreach message framework", "Follow-up plan", "Response and conversation tracker"]
+        "title": "Project hunting & opportunity selection",
+        "summary": "Find and shortlist suitable freelance projects across the categories you deliver—graphics, web, e-commerce, and more.",
+        "directResponsibilities": ["Clarify the project categories and qualification criteria.", "Identify suitable opportunities on freelance platforms.", "Organise opportunity notes and recommended next steps."],
+        "coordinatedSupport": ["Specialist feasibility input when a brief needs technical or creative review."],
+        "proposedDeliverables": ["Category and fit criteria", "Shortlisted project opportunities", "Qualification notes for bidding"]
       },
       {
         "id": "bids-proposals",
         "icon": "file",
         "title": "Freelance bids & proposals",
-        "summary": "Translate a client's brief into a relevant, well-structured proposal with a clear path to the next discussion.",
-        "directResponsibilities": ["Review opportunities for fit with the offered service.", "Tailor bids and proposals to the client's stated needs.", "Manage clarifications and follow-up communication."],
+        "summary": "Translate a client's brief into a professional, customised proposal with a clear path to discussion and award.",
+        "directResponsibilities": ["Review opportunities for fit with the offered service.", "Tailor bids and proposals to the client's stated needs.", "Manage clarifications, follow-ups, and negotiation points."],
         "coordinatedSupport": ["Technical feasibility, delivery estimates, and specialist solution input."],
         "proposedDeliverables": ["Opportunity-fit notes", "Tailored proposal draft", "Clarification questions and follow-up tracker"]
       },
       {
-        "id": "account-management",
+        "id": "client-communication",
         "icon": "users",
-        "title": "Client relationships & CRM",
-        "summary": "Keep the relationship moving with organized account context, attentive communication, and visible next steps.",
-        "directResponsibilities": ["Organize client records, pipeline stages, and follow-up tasks.", "Maintain clear account communication and meeting notes.", "Track open questions, commitments, and next actions."],
-        "coordinatedSupport": ["Custom CRM integrations, advanced automation, or technical configuration."],
-        "proposedDeliverables": ["Account and pipeline structure", "Client communication log", "Follow-up and action tracker"]
+        "title": "Client communication & follow-up",
+        "summary": "Keep conversations moving with clear replies, requirement notes, and consistent follow-ups through to award.",
+        "directResponsibilities": ["Communicate directly with potential clients and answer queries.", "Capture requirements, preferences, and open questions.", "Maintain follow-ups, discussion notes, and next actions."],
+        "coordinatedSupport": ["Specialist input when clients ask detailed delivery or technical questions."],
+        "proposedDeliverables": ["Client communication log", "Requirements summary", "Follow-up and action tracker"]
       },
       {
         "id": "project-coordination",
@@ -269,11 +272,11 @@
       {
         "id": "growth-operations",
         "icon": "chart",
-        "title": "Growth & administrative support",
-        "summary": "Give the day-to-day work behind growth more structure, from research and coordination to practical administrative follow-through.",
-        "directResponsibilities": ["Organize business research, operational tasks, and priorities.", "Support virtual administration and cross-team follow-ups.", "Coordinate growth-related requests and status updates."],
+        "title": "Acquisition support & administration",
+        "summary": "Give the day-to-day work behind project acquisition more structure, from research and coordination to practical administrative follow-through.",
+        "directResponsibilities": ["Organise opportunity research, operational tasks, and priorities.", "Support virtual administration and cross-team follow-ups.", "Coordinate acquisition-related requests and status updates."],
         "coordinatedSupport": ["Advertising execution, creative production, commerce implementation, and other specialist tasks as agreed."],
-        "proposedDeliverables": ["Research or operations brief", "Prioritized task tracker", "Coordination schedule and status summary"]
+        "proposedDeliverables": ["Research or operations brief", "Prioritised task tracker", "Coordination schedule and status summary"]
       }
     ]
   },
@@ -283,35 +286,23 @@
     "description": "Illustrative engagement outlines—not completed client case studies. Each shows a possible scope, my direct responsibilities, and where specialist delivery may be coordinated.",
     "disclaimer": "These are illustrative capabilities and proposed deliverables, not claims of completed projects or client results. Final scope is agreed for each engagement.",
     "categories": [
-      { "id": "research", "label": "Research" },
-      { "id": "outreach", "label": "Outreach" },
+      { "id": "hunting", "label": "Project hunting" },
       { "id": "proposals", "label": "Proposals" },
-      { "id": "accounts", "label": "Accounts" },
+      { "id": "communication", "label": "Communication" },
       { "id": "coordination", "label": "Coordination" },
       { "id": "operations", "label": "Operations" }
     ],
     "items": [
       {
-        "id": "prospect-research",
+        "id": "category-project-hunting",
         "kind": "representative",
-        "serviceId": "lead-generation",
-        "categories": ["research"],
-        "title": "From a broad market to a relevant shortlist",
-        "summary": "A structured research scope for identifying businesses that fit an agreed customer profile.",
-        "directResponsibilities": ["Define prospect criteria with the business.", "Research relevant organizations and contact context.", "Document why each prospect may fit the offer."],
-        "coordinatedSupport": ["Specialist enrichment or technical data work if the research requires it."],
-        "proposedDeliverables": ["Ideal-customer research brief", "Segmented prospect shortlist", "Qualification notes and outreach priorities"]
-      },
-      {
-        "id": "outreach-follow-up",
-        "kind": "representative",
-        "serviceId": "client-acquisition",
-        "categories": ["outreach", "research"],
-        "title": "An outreach sequence with a reason to connect",
-        "summary": "A considered LinkedIn or email approach that connects audience research, relevant messages, and thoughtful follow-up.",
-        "directResponsibilities": ["Translate the offer into audience-specific messages.", "Prepare initial outreach and follow-up drafts.", "Organize reply handling and conversation handoffs."],
-        "coordinatedSupport": ["Deliverability, sending infrastructure, or specialist automation configuration."],
-        "proposedDeliverables": ["Audience and message brief", "Personalized outreach sequence", "Reply and follow-up tracker"]
+        "serviceId": "project-hunting",
+        "categories": ["hunting"],
+        "title": "From open listings to a relevant shortlist",
+        "summary": "A structured hunting scope for identifying freelance projects that fit agreed categories such as graphics, web, video, or e-commerce.",
+        "directResponsibilities": ["Define category and fit criteria with the business.", "Search and shortlist suitable freelance opportunities.", "Document why each opportunity may fit the offer."],
+        "coordinatedSupport": ["Specialist feasibility review when a brief needs technical or creative input."],
+        "proposedDeliverables": ["Category fit criteria", "Shortlisted opportunities", "Bidding priority notes"]
       },
       {
         "id": "bids-and-proposals",
@@ -325,21 +316,21 @@
         "proposedDeliverables": ["Opportunity-fit assessment", "Tailored proposal", "Clarification and follow-up log"]
       },
       {
-        "id": "crm-and-accounts",
+        "id": "client-communication-rhythm",
         "kind": "representative",
-        "serviceId": "account-management",
-        "categories": ["accounts", "operations"],
-        "title": "A clearer view of every client conversation",
-        "summary": "A practical account-organization scope for keeping client context, pipeline stages, and next actions connected.",
-        "directResponsibilities": ["Review the information needed for day-to-day account handling.", "Organize records, notes, pipeline stages, and follow-up tasks.", "Prepare a consistent client communication rhythm."],
-        "coordinatedSupport": ["CRM integrations, migrations, or advanced automation that require technical specialists."],
-        "proposedDeliverables": ["Account-record structure", "Pipeline and follow-up tracker", "Communication and handover notes"]
+        "serviceId": "client-communication",
+        "categories": ["communication"],
+        "title": "Clear conversations from first reply to award",
+        "summary": "A client-communication scope for answering queries, capturing requirements, negotiating terms, and keeping follow-ups consistent.",
+        "directResponsibilities": ["Handle client messages and clarifying questions.", "Record requirements, preferences, and open points.", "Maintain a steady follow-up rhythm through to award."],
+        "coordinatedSupport": ["Specialist answers for detailed delivery, technical, or creative questions."],
+        "proposedDeliverables": ["Communication log", "Requirements summary", "Negotiation and follow-up notes"]
       },
       {
         "id": "scoping-onboarding-coordination",
         "kind": "representative",
         "serviceId": "project-coordination",
-        "categories": ["coordination", "accounts"],
+        "categories": ["coordination", "communication"],
         "title": "A thoughtful handoff from conversation to delivery",
         "summary": "A scoping and onboarding approach that helps clients and specialist teams work from the same understanding.",
         "directResponsibilities": ["Capture business requirements, questions, and priorities.", "Coordinate onboarding, ownership, and communication expectations.", "Connect client feedback with delivery-team updates."],
@@ -347,13 +338,13 @@
         "proposedDeliverables": ["Requirements and scope outline", "Onboarding checklist", "Responsibility map and update cadence"]
       },
       {
-        "id": "growth-and-administration",
+        "id": "acquisition-administration",
         "kind": "representative",
         "serviceId": "growth-operations",
         "categories": ["operations", "coordination"],
-        "title": "More structure behind the next stage of growth",
-        "summary": "A flexible research, virtual administration, and coordination scope for the operational work around business development.",
-        "directResponsibilities": ["Clarify operational priorities and organize task ownership.", "Support research, administrative follow-through, and status tracking.", "Coordinate requests across business and specialist teams."],
+        "title": "More structure behind day-to-day acquisition",
+        "summary": "A flexible research, virtual administration, and coordination scope for the operational work around project acquisition.",
+        "directResponsibilities": ["Clarify operational priorities and organise task ownership.", "Support research, administrative follow-through, and status tracking.", "Coordinate requests across business and specialist teams."],
         "coordinatedSupport": ["Creative, advertising, commerce, or technical implementation by the relevant specialists."],
         "proposedDeliverables": ["Research and priority brief", "Operational task tracker", "Coordination plan and status summary"]
       }
@@ -362,39 +353,28 @@
   "tools": {
     "eyebrow": "Tools & platforms",
     "title": "Familiar platforms. Purposeful workflows.",
-    "description": "Platforms I work with for relationships, prospecting, and outreach. Listing means familiarity—not specialist technical certification or delivery ownership.",
+    "description": "Platforms I work with for freelance bidding, project acquisition, and marketplace collaboration. Listing means familiarity—not specialist technical certification or delivery ownership.",
     "disclaimer": "Listed platforms indicate familiarity only—not certification, endorsement, or a claim of specialist technical proficiency.",
     "categories": [
-      { "id": "crm", "label": "CRM" },
-      { "id": "prospecting-outreach", "label": "Prospecting & outreach" },
-      { "id": "email", "label": "Email" },
       { "id": "freelance", "label": "Freelance" },
       { "id": "commerce", "label": "Commerce" },
       { "id": "advertising", "label": "Advertising" }
     ],
     "items": [
-      { "id": "gohighlevel", "name": "GoHighLevel", "categories": ["crm"] },
-      { "id": "hubspot", "name": "HubSpot", "categories": ["crm"] },
-      { "id": "zoho-crm", "name": "Zoho CRM", "categories": ["crm"] },
-      { "id": "linkedin-sales-navigator", "name": "LinkedIn Sales Navigator", "categories": ["prospecting-outreach"] },
-      { "id": "skylead", "name": "Skylead", "categories": ["prospecting-outreach"] },
-      { "id": "podpitch", "name": "PodPitch", "categories": ["prospecting-outreach"] },
-      { "id": "brevo", "name": "Brevo", "categories": ["email"] },
-      { "id": "instantly-ai", "name": "Instantly.ai", "categories": ["email"] },
-      { "id": "upwork", "name": "Upwork", "categories": ["freelance"] },
       { "id": "freelancer", "name": "Freelancer.com", "categories": ["freelance"] },
+      { "id": "upwork", "name": "Upwork", "categories": ["freelance"] },
       { "id": "fiverr", "name": "Fiverr", "categories": ["freelance"] },
-      { "id": "meta-ads", "name": "Meta Ads", "categories": ["advertising"] },
       { "id": "amazon", "name": "Amazon", "categories": ["commerce"] },
       { "id": "ebay", "name": "eBay", "categories": ["commerce"] },
       { "id": "etsy", "name": "Etsy", "categories": ["commerce"] },
-      { "id": "walmart", "name": "Walmart", "categories": ["commerce"] }
+      { "id": "walmart", "name": "Walmart", "categories": ["commerce"] },
+      { "id": "meta-ads", "name": "Meta Ads", "categories": ["advertising"] }
     ]
   },
   "experience": {
     "eyebrow": "Professional experience",
-    "title": "Experience across conversations, clients, and coordination.",
-    "description": "Business-development, freelance account-management, and sales roles. Dates are shown as supplied; overlapping periods are retained.",
+    "title": "Experience across bidding, clients, and coordination.",
+    "description": "Freelance bidding, project acquisition, and client-communication roles. Dates are shown as supplied; overlapping periods are retained.",
     "presentLabel": "Present",
     "items": [
       {
@@ -413,13 +393,13 @@
       {
         "id": "freelance-business-development",
         "organization": "Freelancer.com & Upwork",
-        "role": "Freelance Business Development & Account Management",
+        "role": "Freelance Bidding & Project Acquisition",
         "startDate": "2023-12",
         "endDate": "2025-12",
         "period": "December 2023–December 2025",
         "highlights": [
-          "Researched prospects and shaped personalized outreach for B2B opportunities.",
-          "Managed client conversations, proposals, and ongoing account follow-up.",
+          "Identified suitable freelance projects across graphics, web, e-commerce, and related categories.",
+          "Submitted customised proposals and managed client conversations through to award.",
           "Supported scoping conversations and coordinated next steps with specialists."
         ]
       },
@@ -431,8 +411,8 @@
         "endDate": "2025-05",
         "period": "February 2025–May 2025",
         "highlights": [
-          "Supported pipeline conversations and prospect qualification.",
-          "Prepared outreach and follow-ups for active sales opportunities.",
+          "Supported active sales conversations and opportunity follow-up.",
+          "Prepared proposals and follow-ups for open opportunities.",
           "Maintained clear records of commitments and next actions."
         ]
       }
@@ -455,11 +435,20 @@
       {
         "id": "intermediate-computer-science",
         "qualification": "Intermediate in Computer Science",
-        "institution": "Rashid Girls College Alipur",
+        "institution": "BISE DG Khan (Rashid Girls College Alipur)",
         "startYear": 2017,
         "endYear": 2019,
         "period": "2017–2019",
         "milestoneId": "intermediate-marks"
+      },
+      {
+        "id": "matriculation",
+        "qualification": "Matriculation (Science Group)",
+        "institution": "BISE DG Khan (High Aims Public School Alipur)",
+        "startYear": 2015,
+        "endYear": 2017,
+        "period": "2015–2017",
+        "milestoneId": "matriculation-marks"
       }
     ],
     "academicMilestones": [
@@ -480,6 +469,15 @@
         "maximum": 1100,
         "decimalPlaces": 0,
         "displayValue": "934 / 1100"
+      },
+      {
+        "id": "matriculation-marks",
+        "educationId": "matriculation",
+        "label": "Matriculation marks",
+        "value": 1012,
+        "maximum": 1100,
+        "decimalPlaces": 0,
+        "displayValue": "1012 / 1100"
       }
     ]
   },
@@ -498,7 +496,7 @@
       "title": "Make the introduction",
       "description": "Draft a subject and message, then continue in your email app.",
       "subjectLabel": "Subject",
-      "subjectPlaceholder": "Business development support for…",
+      "subjectPlaceholder": "Freelance bidding / project acquisition support for…",
       "messageLabel": "Your message",
       "messagePlaceholder": "Tell me about your business and the support you're looking for.",
       "submitLabel": "Open email app",
@@ -523,9 +521,9 @@
   "footer": {
     "signature": "Considered conversations. Meaningful connections.",
     "copyright": "2026 Aneesa Tariq. All rights reserved.",
-    "disclaimer": "Business Development & Client Acquisition Specialist · Islamabad, Pakistan · Developed by Inixio Technologies",
+    "disclaimer": "Freelance Bidder · Project Acquisition Specialist · Client Communication Specialist · Islamabad, Pakistan · Developed by Inixio Technologies",
     "backToTopLabel": "Back to the beginning",
-    "about": "Business development and client acquisition support for international teams, with a clear line between direct expertise and coordinated specialist delivery.",
+    "about": "Freelance bidding and project acquisition support for international teams, with a clear line between direct expertise and coordinated specialist delivery.",
     "quickLinksTitle": "Explore",
     "contactTitle": "Get in touch",
     "links": [

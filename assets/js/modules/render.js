@@ -1,15 +1,13 @@
 import { assetUrl, escapeHtml as esc, icon, pictureMarkup, qs, setHtml, setText } from './utils.js';
 
 const EXPERTISE_ICONS = {
-  'b2b-development': 'target',
-  'international-acquisition': 'globe',
-  'linkedin-email-outreach': 'send',
   'bidding-proposals': 'file',
+  'project-hunting': 'target',
+  'client-communication': 'send',
+  'international-acquisition': 'globe',
   'client-relationships': 'users',
-  'pipeline-crm': 'chart',
   'scoping-onboarding': 'layers',
   'virtual-delivery': 'handshake',
-  'growth-support': 'spark',
   'virtual-operations': 'briefcase'
 };
 
@@ -48,7 +46,7 @@ export function renderShell(content) {
   const profile = content.profile;
   setText(qs('[data-brand-initials]'), profile.initials);
   setText(qs('[data-brand-name]'), profile.name);
-  setText(qs('[data-brand-role]'), 'Business Development');
+  setText(qs('[data-brand-role]'), profile.brandRole || 'Business Development Executive');
 
   setHtml(
     qs('[data-nav-list]'),
@@ -204,6 +202,8 @@ export function renderExpertise(content) {
   setText(qs('[data-expertise-eyebrow]'), expertise.eyebrow);
   setText(qs('[data-expertise-title]'), expertise.title);
   setText(qs('[data-expertise-description]'), expertise.description);
+  setText(qs('[data-projects-title]'), expertise.projectCategoriesTitle || 'Projects I hunt and bring');
+  setText(qs('[data-projects-lead]'), expertise.projectCategoriesLead || '');
   setText(qs('[data-skills-title]'), expertise.skillsTitle || 'Capability focus');
 
   setHtml(
@@ -219,6 +219,13 @@ export function renderExpertise(content) {
           <h3>${esc(item.title)}</h3>
         </article>`
       )
+      .join('')
+  );
+
+  setHtml(
+    qs('[data-projects-grid]'),
+    (expertise.projectCategories || [])
+      .map((item, i) => `<span class="project-chip" data-reveal="zoom" data-delay="${(i % 5) + 1}">${esc(item)}</span>`)
       .join('')
   );
 
@@ -509,7 +516,7 @@ export function renderFooter(content) {
         <div class="footer-brand">
           <a class="brand" href="#home" aria-label="${esc(profile.name)}, back to the top">
             <span class="brand__mark">${esc(profile.initials)}</span>
-            <span class="brand__text"><span class="brand__name">${esc(profile.name)}</span><span class="brand__role">Business Development</span></span>
+            <span class="brand__text"><span class="brand__name">${esc(profile.name)}</span><span class="brand__role">${esc(profile.brandRole || 'Business Development Executive')}</span></span>
           </a>
           <p class="footer-signature" style="margin-top:1.25rem">${esc(footer.signature || '')}</p>
           <p>${esc(footer.about || '')}</p>

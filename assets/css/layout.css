@@ -87,7 +87,7 @@
 .brand__name {
   font-family: var(--font-heading);
   font-weight: 700;
-  font-size: 1.35rem;
+  font-size: 1.52rem;
   letter-spacing: 0.01em;
   line-height: 1.1;
   text-transform: capitalize;
@@ -96,8 +96,8 @@
 .brand__role {
   color: var(--color-text-dim);
   font-family: var(--font-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.08em;
+  font-size: 0.5rem;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -731,9 +731,8 @@
 }
 
 .stats-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  max-width: 44rem;
-  margin: 0 auto var(--space-5);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 0 var(--space-5);
 }
 
 .qual-grid,
@@ -743,8 +742,34 @@
 }
 
 .expertise-grid {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--space-4);
+}
+
+.projects-hunt {
+  margin-top: var(--space-7);
+  text-align: center;
+}
+
+.projects-hunt__title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.2rem, 1rem + 0.8vw, 1.55rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.projects-hunt__lead {
+  max-width: 42rem;
+  margin: 0.75rem auto 1.35rem;
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+
+.projects-hunt__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
 }
 
 .tools-grid {
@@ -753,7 +778,7 @@
 }
 
 .education-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .skills-cloud {

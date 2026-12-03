@@ -75,9 +75,9 @@
   "pwa": {
     "enabled": true,
     "id": ".",
-    "name": "Aneesa Tariq — Business Development",
+    "name": "Aneesa Tariq — Freelance Bidding",
     "shortName": "Aneesa Tariq",
-    "description": "Business development, client acquisition, and international collaboration with Aneesa Tariq.",
+    "description": "Freelance bidding, project acquisition, and client communication with Aneesa Tariq.",
     "lang": "en",
     "startURL": ".",
     "scope": ".",
@@ -151,7 +151,7 @@
         "width": 1200,
         "height": 630,
         "type": "image/jpeg",
-        "alt": "Aneesa Tariq — Business Development & Client Acquisition Specialist. International B2B Collaboration."
+        "alt": "Aneesa Tariq — Freelance Bidder | Project Acquisition Specialist | Client Communication Specialist."
       }
     },
     "fonts": {

@@ -347,6 +347,25 @@
   transform: translateY(-2px);
 }
 
+.project-chip {
+  padding: 0.55rem 1rem;
+  border: 1px solid rgba(46, 211, 232, 0.28);
+  border-radius: 999px;
+  background: rgba(46, 211, 232, 0.08);
+  color: var(--color-cyan-soft);
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: color var(--t-fast), border-color var(--t-fast), background var(--t-fast), transform var(--duration) var(--ease-out);
+}
+
+.project-chip:hover {
+  color: var(--color-white);
+  border-color: rgba(46, 211, 232, 0.55);
+  background: rgba(46, 211, 232, 0.14);
+  transform: translateY(-2px);
+}
+
 .collab-panel {
   margin-top: var(--space-6);
   padding: var(--space-5);

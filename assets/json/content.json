@@ -11,6 +11,8 @@
     "initials": "AT",
     "role": "Freelance Bidder | Project Acquisition Specialist | Client Communication Specialist",
     "brandRole": "Business Development Executive",
+    "cv": "assets/resume/Aneesa-Tariq-Cv.pdf",
+    "cvLabel": "Download CV",
     "email": "aneesaa.tariq@gmail.com",
     "location": {
       "city": "Islamabad",
@@ -120,7 +122,8 @@
     "copyEmailLabel": "Copy email",
     "links": [
       { "label": "Browse tools & platforms", "href": "#tools" },
-      { "label": "See my experience", "href": "#experience" }
+      { "label": "See my experience", "href": "#experience" },
+      { "label": "Download CV", "href": "assets/resume/Aneesa-Tariq-Cv.pdf", "download": true }
     ],
     "chips": ["Freelance Bidding", "Proposals", "Client Communication"],
     "tile": { "small": "01", "text": "BD" },

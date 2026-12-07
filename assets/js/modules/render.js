@@ -61,7 +61,14 @@ export function renderShell(content) {
   setText(qs('[data-nav-toggle-label]'), content.ui?.openMenu || 'Open navigation');
   qs('[data-site-nav]')?.setAttribute('aria-label', content.ui?.navigationLabel || 'Main navigation');
   setText(qs('[data-skip-link]'), content.ui?.skipToContent || 'Skip to main content');
-  setText(qs('[data-nav-cta]'), content.ui?.welcome?.secondaryLabel || "Let's talk");
+
+  const navCta = qs('[data-nav-cta]');
+  if (navCta) {
+    const cvHref = profile.cv ? assetUrl(profile.cv) : './assets/resume/Aneesa-Tariq-Cv.pdf';
+    navCta.setAttribute('href', cvHref);
+    navCta.setAttribute('download', '');
+    setText(navCta, profile.cvLabel || 'Download CV');
+  }
 }
 
 export function renderHome(content, settings) {
@@ -91,7 +98,14 @@ export function renderHome(content, settings) {
         <button class="btn btn--ghost" type="button" data-copy-email>${icon('copy')}${esc(home.copyEmailLabel || 'Copy email')}</button>
       </div>
       <div class="hero-links">
-        ${(home.links || []).map((link) => `<a class="hero-link" href="${esc(link.href)}">${esc(link.label)}${icon('arrow')}</a>`).join('')}
+        ${(home.links || [])
+          .map((link) => {
+            const isDownload = link.download || /\.pdf$/i.test(link.href || '');
+            const href = isDownload ? assetUrl(link.href) : link.href;
+            const downloadAttr = isDownload ? ' download' : '';
+            return `<a class="hero-link" href="${esc(href)}"${downloadAttr}>${esc(link.label)}${icon('arrow')}</a>`;
+          })
+          .join('')}
       </div>
       <ul class="hero-stats" aria-label="Portfolio at a glance">${stats}</ul>
     `

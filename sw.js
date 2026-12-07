@@ -40,7 +40,8 @@ const SHELL = [
   './assets/image/covers/about-800.jpg',
   './assets/image/icons/favicon.svg',
   './assets/image/icons/icon-192.png',
-  './assets/image/icons/icon-512.png'
+  './assets/image/icons/icon-512.png',
+  './assets/resume/Aneesa-Tariq-Cv.pdf'
 ];
 
 function toScopedURL(path) {
